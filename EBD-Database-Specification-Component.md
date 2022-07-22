@@ -4,7 +4,7 @@ The aim of this artifact is to provide a clear and concise representation of the
 
 ### 1. Class diagram
 
-![Figure 1: iNeedHelp conceptual data model in UML](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/datamodel/datamodel.png)
+![Figure 1: iNeedHelp conceptual data model in UML](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/datamodel/datamodel.png)
 
 ### 2. Additional Business Rules
 
