@@ -50,11 +50,11 @@ User assistence is provided in various ways such as:
 - Notifications when creating comments or answers
 
 
-![Figure 1.1 - App Help 1](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/pa-appHelp1.png)
+![Figure 1.1 - App Help 1](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/pa-appHelp1.png)
 
 - Labels and hints on textboxs, which help users fill them
 
-![Figure 1.2 - App Help 2](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/pa-appHelp2.png)
+![Figure 1.2 - App Help 2](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/pa-appHelp2.png)
 
 ### 4. Input Validation
 
@@ -167,7 +167,7 @@ Our product gives its users a clean and easy way to ask and answer questions abo
 
 ### 2. Video presentation
 
-[![preview](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/lbaw2153.png)](https://drive.google.com/file/d/1UqQPkckxjtsBgQBm5w39d06OBQK2sFYx/view?usp=sharing)
+[![preview](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/lbaw2153.png)](https://drive.google.com/file/d/1UqQPkckxjtsBgQBm5w39d06OBQK2sFYx/view?usp=sharing)
 
 
 
