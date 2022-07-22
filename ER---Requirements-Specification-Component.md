@@ -22,7 +22,7 @@ This artifact contains the specifications of the actors involved and their user 
 
 For iNeedHelp, the actors are represented in Figure 1 and described in Table 1.
 
-![Figure 2.1 - iNeedHelp Actors](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/actorDiagram.drawio.png)
+![Figure 2.1 - iNeedHelp Actors](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/actorDiagram.drawio.png)
 <p align = "center">
 Figure 2.1 - iNeedHelp Actors
 </p>
@@ -196,7 +196,7 @@ This artifact includes two elements:
 
 The iNeedHelp system is organized in four main areas, the static/misc pages that provide general information about the system (Static Pages), the pages used to explore and access the questions and answers (Q&A), the pages with the user profile and profile settings (User Pages), and the pages with administration features (Administration).
 
-![Figure 3.1: iNeedHelp Sitemap (UI01)](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/sitemap.drawio.png)
+![Figure 3.1: iNeedHelp Sitemap (UI01)](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/sitemap.drawio.png)
 <p align = "center">
 Figure 3.1 - iNeedHelp Sitemap
 </p>
@@ -207,25 +207,25 @@ For iNeedHelp, the wireframes for the home page (UI01), the
 user profile page (UI10), the question and answer page (UI20), and the page to create a question (UI21) are presented in Figures 3.2, 3.3, 3.4, and 3.5, respectively.
 All pages should include a header and footer with common features such as home, search, contact and about. The logo button should work as a link to the homepage. Users will be able to upvote, downvote or edit an answer if they are the author.
 
-![Figure 3.2: Home Page (UI01)](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/ui01.drawio.png)
+![Figure 3.2: Home Page (UI01)](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/ui01.drawio.png)
 <p align = "center">
 Figure 3.2 - iNeedHelp Wireframe - Home Page (UI01)
 </p>
 <br>
 
-![Figure 3.3: User Profile Page (UI10)](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/ui10.drawio.png)
+![Figure 3.3: User Profile Page (UI10)](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/ui10.drawio.png)
 <p align = "center">
 Figure 3.3 - iNeedHelp Wireframe - User Profile Page (UI10)
 </p>
 <br>
 
-![Figure 3.4: Question and Answer Page (UI20)](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/ui20.drawio.png)
+![Figure 3.4: Question and Answer Page (UI20)](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/ui20.drawio.png)
 <p align = "center">
 Figure 3.4 - iNeedHelp Wireframe - Question and Answer Page (UI20)
 </p>
 <br>
 
-![Figure 3.5: Create Question Page (UI21)](https://git.fe.up.pt/lbaw/lbaw2122/lbaw2153/-/raw/main/img/ui21.drawio.png)
+![Figure 3.5: Create Question Page (UI21)](https://github.com/FabioMiguel2000/iNeedHelp/blob/main/img/ui21.drawio.png)
 <p align = "center">
 Figure 3.5 - iNeedHelp Wireframe - Create Question Page (UI21)
 </p>
